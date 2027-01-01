@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T14:31:14Z",
-  "ember_fetched_at": "2026-12-31T14:28:36Z",
-  "climate_trace_fetched_at": "2026-12-31T14:31:14Z",
+  "updated_at": "2027-01-01T14:56:26Z",
+  "ember_fetched_at": "2027-01-01T14:55:03Z",
+  "climate_trace_fetched_at": "2027-01-01T14:56:26Z",
   "countries": {
     "ZAF": {
       "name": "South Africa",
@@ -13,8 +13,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 14.68,
           "renewables_gwh": 2820.0,
-          "co2_mt": 19.602223239091,
-          "co2_source": "climate_trace"
+          "co2_mt": 12.66,
+          "co2_source": "ember"
         },
         {
           "month": "2025-02",
@@ -23,8 +23,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 12.96,
           "renewables_gwh": 2260.0,
-          "co2_mt": 17.798248869947003,
-          "co2_source": "climate_trace"
+          "co2_mt": 11.98,
+          "co2_source": "ember"
         },
         {
           "month": "2025-03",
@@ -33,8 +33,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 10.88,
           "renewables_gwh": 2110.0,
-          "co2_mt": 19.362950965241,
-          "co2_source": "climate_trace"
+          "co2_mt": 13.96,
+          "co2_source": "ember"
         },
         {
           "month": "2025-04",
@@ -43,8 +43,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 9.98,
           "renewables_gwh": 1870.0,
-          "co2_mt": 18.381459559569002,
-          "co2_source": "climate_trace"
+          "co2_mt": 13.32,
+          "co2_source": "ember"
         },
         {
           "month": "2025-05",
@@ -53,8 +53,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 11.09,
           "renewables_gwh": 2260.0,
-          "co2_mt": 19.3894292182657,
-          "co2_source": "climate_trace"
+          "co2_mt": 14.48,
+          "co2_source": "ember"
         },
         {
           "month": "2025-06",
@@ -63,8 +63,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 11.13,
           "renewables_gwh": 2290.0,
-          "co2_mt": 19.613718854186402,
-          "co2_source": "climate_trace"
+          "co2_mt": 14.68,
+          "co2_source": "ember"
         },
         {
           "month": "2025-07",
@@ -73,8 +73,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 11.23,
           "renewables_gwh": 2370.0,
-          "co2_mt": 20.431822479266902,
-          "co2_source": "climate_trace"
+          "co2_mt": 15.11,
+          "co2_source": "ember"
         },
         {
           "month": "2025-08",
@@ -83,8 +83,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 11.64,
           "renewables_gwh": 2360.0,
-          "co2_mt": 19.691906174309,
-          "co2_source": "climate_trace"
+          "co2_mt": 14.45,
+          "co2_source": "ember"
         },
         {
           "month": "2025-09",
@@ -93,8 +93,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 12.84,
           "renewables_gwh": 2410.0,
-          "co2_mt": 18.379817138732303,
-          "co2_source": "climate_trace"
+          "co2_mt": 13.22,
+          "co2_source": "ember"
         },
         {
           "month": "2025-10",
@@ -103,8 +103,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 15.58,
           "renewables_gwh": 3010.0,
-          "co2_mt": 18.6204871334948,
-          "co2_source": "climate_trace"
+          "co2_mt": 13.11,
+          "co2_source": "ember"
         },
         {
           "month": "2025-11",
@@ -113,8 +113,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 15.44,
           "renewables_gwh": 2830.0,
-          "co2_mt": 18.150518111997002,
-          "co2_source": "climate_trace"
+          "co2_mt": 11.83,
+          "co2_source": "ember"
         },
         {
           "month": "2025-12",
@@ -123,8 +123,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 18.86,
           "renewables_gwh": 3300.0,
-          "co2_mt": 18.386936072826202,
-          "co2_source": "climate_trace"
+          "co2_mt": 10.48,
+          "co2_source": "ember"
         },
         {
           "month": "2026-01",
@@ -235,7 +235,8 @@
           "ember"
         ],
         "co2": [
-          "climate_trace"
+          "climate_trace",
+          "ember"
         ]
       }
     },
@@ -249,8 +250,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 26.88,
           "renewables_gwh": 320.0,
-          "co2_mt": 0.11630869266373801,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.06,
+          "co2_source": "ember"
         },
         {
           "month": "2025-02",
@@ -259,8 +260,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 31.91,
           "renewables_gwh": 360.0,
-          "co2_mt": 0.10653092599325198,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.06,
+          "co2_source": "ember"
         },
         {
           "month": "2025-03",
@@ -269,8 +270,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 26.74,
           "renewables_gwh": 330.0,
-          "co2_mt": 0.120309600804652,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.08,
+          "co2_source": "ember"
         },
         {
           "month": "2025-04",
@@ -279,8 +280,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 24.72,
           "renewables_gwh": 290.0,
-          "co2_mt": 0.11406708364876,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.06,
+          "co2_source": "ember"
         },
         {
           "month": "2025-05",
@@ -289,8 +290,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 21.2,
           "renewables_gwh": 260.0,
-          "co2_mt": 0.11767414854165399,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.07,
+          "co2_source": "ember"
         },
         {
           "month": "2025-06",
@@ -299,8 +300,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 25.41,
           "renewables_gwh": 300.0,
-          "co2_mt": 0.11326799941883198,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.05,
+          "co2_source": "ember"
         },
         {
           "month": "2025-07",
@@ -309,8 +310,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 23.95,
           "renewables_gwh": 300.0,
-          "co2_mt": 0.11682924569456399,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.05,
+          "co2_source": "ember"
         },
         {
           "month": "2025-08",
@@ -319,8 +320,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 23.53,
           "renewables_gwh": 300.0,
-          "co2_mt": 0.11709210713057198,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.07,
+          "co2_source": "ember"
         },
         {
           "month": "2025-09",
@@ -329,8 +330,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 27.12,
           "renewables_gwh": 330.0,
-          "co2_mt": 0.11448571813284002,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.07,
+          "co2_source": "ember"
         },
         {
           "month": "2025-10",
@@ -339,8 +340,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 26.34,
           "renewables_gwh": 340.0,
-          "co2_mt": 0.118680990820862,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.07,
+          "co2_source": "ember"
         },
         {
           "month": "2025-11",
@@ -349,8 +350,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 31.15,
           "renewables_gwh": 400.0,
-          "co2_mt": 0.11717799162186399,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.06,
+          "co2_source": "ember"
         },
         {
           "month": "2025-12",
@@ -359,8 +360,8 @@
           "coal_gwh_source": null,
           "renewables_share_pct": 25.66,
           "renewables_gwh": 340.0,
-          "co2_mt": 0.12285447689140802,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.06,
+          "co2_source": "ember"
         },
         {
           "month": "2026-01",
@@ -469,7 +470,8 @@
           "ember"
         ],
         "co2": [
-          "climate_trace"
+          "climate_trace",
+          "ember"
         ]
       }
     },
@@ -483,8 +485,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 14.02,
           "renewables_gwh": 3750.0,
-          "co2_mt": 12.545488706273,
-          "co2_source": "climate_trace"
+          "co2_mt": 13.06,
+          "co2_source": "ember"
         },
         {
           "month": "2025-02",
@@ -493,8 +495,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 15.08,
           "renewables_gwh": 3760.0,
-          "co2_mt": 11.376048534193002,
-          "co2_source": "climate_trace"
+          "co2_mt": 11.92,
+          "co2_source": "ember"
         },
         {
           "month": "2025-03",
@@ -503,8 +505,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 15.27,
           "renewables_gwh": 4380.0,
-          "co2_mt": 12.697306877028602,
-          "co2_source": "climate_trace"
+          "co2_mt": 13.6,
+          "co2_source": "ember"
         },
         {
           "month": "2025-04",
@@ -513,8 +515,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 16.35,
           "renewables_gwh": 4840.0,
-          "co2_mt": 12.445538322427002,
-          "co2_source": "climate_trace"
+          "co2_mt": 14.13,
+          "co2_source": "ember"
         },
         {
           "month": "2025-05",
@@ -523,8 +525,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 12.76,
           "renewables_gwh": 4290.0,
-          "co2_mt": 13.0906999806123,
-          "co2_source": "climate_trace"
+          "co2_mt": 16.76,
+          "co2_source": "ember"
         },
         {
           "month": "2025-06",
@@ -533,8 +535,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 12.42,
           "renewables_gwh": 4080.0,
-          "co2_mt": 12.6781056702245,
-          "co2_source": "climate_trace"
+          "co2_mt": 16.12,
+          "co2_source": "ember"
         },
         {
           "month": "2025-07",
@@ -543,8 +545,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 14.16,
           "renewables_gwh": 4780.0,
-          "co2_mt": 13.035261346933002,
-          "co2_source": "climate_trace"
+          "co2_mt": 15.72,
+          "co2_source": "ember"
         },
         {
           "month": "2025-08",
@@ -553,8 +555,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 12.34,
           "renewables_gwh": 4270.0,
-          "co2_mt": 13.054764570301302,
-          "co2_source": "climate_trace"
+          "co2_mt": 16.99,
+          "co2_source": "ember"
         },
         {
           "month": "2025-09",
@@ -563,8 +565,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 10.32,
           "renewables_gwh": 3280.0,
-          "co2_mt": 12.377983415746602,
-          "co2_source": "climate_trace"
+          "co2_mt": 14.89,
+          "co2_source": "ember"
         },
         {
           "month": "2025-10",
@@ -573,8 +575,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 12.34,
           "renewables_gwh": 3830.0,
-          "co2_mt": 12.795746373057701,
-          "co2_source": "climate_trace"
+          "co2_mt": 14.2,
+          "co2_source": "ember"
         },
         {
           "month": "2025-11",
@@ -583,8 +585,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 14.61,
           "renewables_gwh": 4000.0,
-          "co2_mt": 12.3691912128835,
-          "co2_source": "climate_trace"
+          "co2_mt": 12.78,
+          "co2_source": "ember"
         },
         {
           "month": "2025-12",
@@ -593,8 +595,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 13.66,
           "renewables_gwh": 3630.0,
-          "co2_mt": 12.987974290319501,
-          "co2_source": "climate_trace"
+          "co2_mt": 12.85,
+          "co2_source": "ember"
         },
         {
           "month": "2026-01",
@@ -730,8 +732,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 20.02,
           "renewables_gwh": 13280.0,
-          "co2_mt": 4.8397885661543,
-          "co2_source": "climate_trace"
+          "co2_mt": 3.02,
+          "co2_source": "ember"
         },
         {
           "month": "2025-02",
@@ -740,8 +742,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 22.2,
           "renewables_gwh": 14350.0,
-          "co2_mt": 4.4705023458996,
-          "co2_source": "climate_trace"
+          "co2_mt": 2.84,
+          "co2_source": "ember"
         },
         {
           "month": "2025-03",
@@ -750,8 +752,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 23.99,
           "renewables_gwh": 16320.0,
-          "co2_mt": 4.46436863289465,
-          "co2_source": "climate_trace"
+          "co2_mt": 2.77,
+          "co2_source": "ember"
         },
         {
           "month": "2025-04",
@@ -760,8 +762,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 24.26,
           "renewables_gwh": 15070.0,
-          "co2_mt": 4.390782863142,
-          "co2_source": "climate_trace"
+          "co2_mt": 3.05,
+          "co2_source": "ember"
         },
         {
           "month": "2025-05",
@@ -770,8 +772,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 28.67,
           "renewables_gwh": 17650.0,
-          "co2_mt": 4.7745376651502,
-          "co2_source": "climate_trace"
+          "co2_mt": 3.04,
+          "co2_source": "ember"
         },
         {
           "month": "2025-06",
@@ -780,8 +782,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 29.4,
           "renewables_gwh": 17450.0,
-          "co2_mt": 4.49152195636225,
-          "co2_source": "climate_trace"
+          "co2_mt": 3.66,
+          "co2_source": "ember"
         },
         {
           "month": "2025-07",
@@ -790,8 +792,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 30.38,
           "renewables_gwh": 18580.0,
-          "co2_mt": 3.473725,
-          "co2_source": "climate_trace"
+          "co2_mt": 4.88,
+          "co2_source": "ember"
         },
         {
           "month": "2025-08",
@@ -800,8 +802,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 32.42,
           "renewables_gwh": 19840.0,
-          "co2_mt": 5.166226680199551,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.29,
+          "co2_source": "ember"
         },
         {
           "month": "2025-09",
@@ -810,8 +812,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 33.77,
           "renewables_gwh": 20440.0,
-          "co2_mt": 4.8670183824929,
-          "co2_source": "climate_trace"
+          "co2_mt": 4.57,
+          "co2_source": "ember"
         },
         {
           "month": "2025-10",
@@ -820,8 +822,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 32.47,
           "renewables_gwh": 20470.0,
-          "co2_mt": 5.3876396155677,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.57,
+          "co2_source": "ember"
         },
         {
           "month": "2025-11",
@@ -830,8 +832,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 28.37,
           "renewables_gwh": 17500.0,
-          "co2_mt": 6.8518128932890505,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.96,
+          "co2_source": "ember"
         },
         {
           "month": "2025-12",
@@ -840,8 +842,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 27.46,
           "renewables_gwh": 18010.0,
-          "co2_mt": 5.925438348847801,
-          "co2_source": "climate_trace"
+          "co2_mt": 4.35,
+          "co2_source": "ember"
         },
         {
           "month": "2026-01",
@@ -952,133 +954,14 @@
           "ember"
         ],
         "co2": [
-          "climate_trace"
+          "climate_trace",
+          "ember"
         ]
       }
     },
     "IDN": {
       "name": "Indonesia",
       "rows": [
-        {
-          "month": "2025-01",
-          "coal_share_pct": null,
-          "coal_gwh": 29135.832,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 31.75176,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-02",
-          "coal_share_pct": null,
-          "coal_gwh": 26587.379,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 28.9768,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-03",
-          "coal_share_pct": null,
-          "coal_gwh": 30822.969,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 33.59609,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-04",
-          "coal_share_pct": null,
-          "coal_gwh": 29881.847,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 32.56921,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-05",
-          "coal_share_pct": null,
-          "coal_gwh": 30379.572,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 33.10971,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-06",
-          "coal_share_pct": null,
-          "coal_gwh": 28830.783,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 31.42249,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-07",
-          "coal_share_pct": null,
-          "coal_gwh": 28208.979,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 30.73983,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-08",
-          "coal_share_pct": null,
-          "coal_gwh": 29338.174,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 31.97374,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-09",
-          "coal_share_pct": null,
-          "coal_gwh": 29336.827,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 31.97531,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-10",
-          "coal_share_pct": null,
-          "coal_gwh": 31122.578,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 33.92578,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-11",
-          "coal_share_pct": null,
-          "coal_gwh": 28888.224,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 31.48251,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-12",
-          "coal_share_pct": null,
-          "coal_gwh": 30116.662,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 32.82245,
-          "co2_source": "climate_trace"
-        },
         {
           "month": "2026-01",
           "coal_share_pct": null,
@@ -1200,8 +1083,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 16.72,
           "renewables_gwh": 3780.0,
-          "co2_mt": 14.995130597075567,
-          "co2_source": "climate_trace"
+          "co2_mt": 11.5,
+          "co2_source": "ember"
         },
         {
           "month": "2025-02",
@@ -1210,8 +1093,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 16.96,
           "renewables_gwh": 3730.0,
-          "co2_mt": 14.370250975164431,
-          "co2_source": "climate_trace"
+          "co2_mt": 11.55,
+          "co2_source": "ember"
         },
         {
           "month": "2025-03",
@@ -1220,8 +1103,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 15.77,
           "renewables_gwh": 4220.0,
-          "co2_mt": 16.643644120352,
-          "co2_source": "climate_trace"
+          "co2_mt": 14.91,
+          "co2_source": "ember"
         },
         {
           "month": "2025-04",
@@ -1230,8 +1113,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 13.98,
           "renewables_gwh": 3720.0,
-          "co2_mt": 16.76526258976,
-          "co2_source": "climate_trace"
+          "co2_mt": 14.99,
+          "co2_source": "ember"
         },
         {
           "month": "2025-05",
@@ -1240,8 +1123,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 11.13,
           "renewables_gwh": 3140.0,
-          "co2_mt": 18.181106964304,
-          "co2_source": "climate_trace"
+          "co2_mt": 14.75,
+          "co2_source": "ember"
         },
         {
           "month": "2025-06",
@@ -1250,8 +1133,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 11.93,
           "renewables_gwh": 3340.0,
-          "co2_mt": 17.379523041244433,
-          "co2_source": "climate_trace"
+          "co2_mt": 11.48,
+          "co2_source": "ember"
         },
         {
           "month": "2025-07",
@@ -1260,8 +1143,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 14.33,
           "renewables_gwh": 4160.0,
-          "co2_mt": 17.95397313567643,
-          "co2_source": "climate_trace"
+          "co2_mt": 9.72,
+          "co2_source": "ember"
         },
         {
           "month": "2025-08",
@@ -1270,8 +1153,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 12.39,
           "renewables_gwh": 3590.0,
-          "co2_mt": 17.62064079948443,
-          "co2_source": "climate_trace"
+          "co2_mt": 10.31,
+          "co2_source": "ember"
         },
         {
           "month": "2025-09",
@@ -1280,8 +1163,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 11.12,
           "renewables_gwh": 2930.0,
-          "co2_mt": 16.537176470627568,
-          "co2_source": "climate_trace"
+          "co2_mt": 9.12,
+          "co2_source": "ember"
         },
         {
           "month": "2025-10",
@@ -1290,8 +1173,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 11.12,
           "renewables_gwh": 2970.0,
-          "co2_mt": 16.638565591312002,
-          "co2_source": "climate_trace"
+          "co2_mt": 8.84,
+          "co2_source": "ember"
         },
         {
           "month": "2025-11",
@@ -1300,8 +1183,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 12.86,
           "renewables_gwh": 3120.0,
-          "co2_mt": 16.02167268047643,
-          "co2_source": "climate_trace"
+          "co2_mt": 8.66,
+          "co2_source": "ember"
         },
         {
           "month": "2025-12",
@@ -1310,8 +1193,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 16.22,
           "renewables_gwh": 4220.0,
-          "co2_mt": 16.11150935299557,
-          "co2_source": "climate_trace"
+          "co2_mt": 11.72,
+          "co2_source": "ember"
         },
         {
           "month": "2026-01",
@@ -1422,7 +1305,8 @@
           "ember"
         ],
         "co2": [
-          "climate_trace"
+          "climate_trace",
+          "ember"
         ]
       }
     },
@@ -1432,122 +1316,122 @@
         {
           "month": "2025-01",
           "coal_share_pct": null,
-          "coal_gwh": 2.298,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 6.46,
           "renewables_gwh": 220.0,
-          "co2_mt": 1.929935,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.53,
+          "co2_source": "ember"
         },
         {
           "month": "2025-02",
           "coal_share_pct": null,
-          "coal_gwh": 2.153,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 6.49,
           "renewables_gwh": 210.0,
-          "co2_mt": 1.801296,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.47,
+          "co2_source": "ember"
         },
         {
           "month": "2025-03",
           "coal_share_pct": null,
-          "coal_gwh": 2.485,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 7.04,
           "renewables_gwh": 260.0,
-          "co2_mt": 2.036499,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.63,
+          "co2_source": "ember"
         },
         {
           "month": "2025-04",
           "coal_share_pct": null,
-          "coal_gwh": 2.388,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 7.64,
           "renewables_gwh": 250.0,
-          "co2_mt": 1.863982,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.46,
+          "co2_source": "ember"
         },
         {
           "month": "2025-05",
           "coal_share_pct": null,
-          "coal_gwh": 2.395,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 7.46,
           "renewables_gwh": 260.0,
-          "co2_mt": 1.922741,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.61,
+          "co2_source": "ember"
         },
         {
           "month": "2025-06",
           "coal_share_pct": null,
-          "coal_gwh": 2.208,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 7.8,
           "renewables_gwh": 250.0,
-          "co2_mt": 1.782265,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.39,
+          "co2_source": "ember"
         },
         {
           "month": "2025-07",
           "coal_share_pct": null,
-          "coal_gwh": 2.207,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 7.33,
           "renewables_gwh": 220.0,
-          "co2_mt": 1.805325,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.36,
+          "co2_source": "ember"
         },
         {
           "month": "2025-08",
           "coal_share_pct": null,
-          "coal_gwh": 2.155,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 7.38,
           "renewables_gwh": 230.0,
-          "co2_mt": 1.742425,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.39,
+          "co2_source": "ember"
         },
         {
           "month": "2025-09",
           "coal_share_pct": null,
-          "coal_gwh": 2.201,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 8.94,
           "renewables_gwh": 280.0,
-          "co2_mt": 1.729761,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.23,
+          "co2_source": "ember"
         },
         {
           "month": "2025-10",
           "coal_share_pct": null,
-          "coal_gwh": 2.316,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 9.66,
           "renewables_gwh": 320.0,
-          "co2_mt": 1.826016,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.37,
+          "co2_source": "ember"
         },
         {
           "month": "2025-11",
           "coal_share_pct": null,
-          "coal_gwh": 2.271,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 9.66,
           "renewables_gwh": 340.0,
-          "co2_mt": 1.822451,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.42,
+          "co2_source": "ember"
         },
         {
           "month": "2025-12",
           "coal_share_pct": null,
-          "coal_gwh": 2.298,
-          "coal_gwh_source": "climate_trace",
+          "coal_gwh": null,
+          "coal_gwh_source": null,
           "renewables_share_pct": 9.85,
           "renewables_gwh": 340.0,
-          "co2_mt": 1.743686,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.24,
+          "co2_source": "ember"
         },
         {
           "month": "2026-01",
@@ -1658,133 +1542,14 @@
           "ember"
         ],
         "co2": [
-          "climate_trace"
+          "climate_trace",
+          "ember"
         ]
       }
     },
     "ETH": {
       "name": "Ethiopia",
       "rows": [
-        {
-          "month": "2025-01",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.000668,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-02",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.000599,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-03",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.000675,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-04",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.00064,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-05",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.000656,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-06",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.000624,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-07",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.000645,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-08",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.000637,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-09",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.000616,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-10",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.000648,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-11",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.000646,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-12",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.00071,
-          "co2_source": "climate_trace"
-        },
         {
           "month": "2026-01",
           "coal_share_pct": null,
@@ -1897,126 +1662,6 @@
     "TZA": {
       "name": "Tanzania",
       "rows": [
-        {
-          "month": "2025-01",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.352449,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-02",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.314474,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-03",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.344518,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-04",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.321362,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-05",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.32401,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-06",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.311021,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-07",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.320127,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-08",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.319928,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-09",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.316256,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-10",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.316178,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-11",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.318279,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-12",
-          "coal_share_pct": null,
-          "coal_gwh": 0.0,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.348566,
-          "co2_source": "climate_trace"
-        },
         {
           "month": "2026-01",
           "coal_share_pct": null,
@@ -2132,126 +1777,6 @@
       "name": "Senegal",
       "rows": [
         {
-          "month": "2025-01",
-          "coal_share_pct": null,
-          "coal_gwh": 7.718,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.484347,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-02",
-          "coal_share_pct": null,
-          "coal_gwh": 7.084,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.444576,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-03",
-          "coal_share_pct": null,
-          "coal_gwh": 7.997,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.501869,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-04",
-          "coal_share_pct": null,
-          "coal_gwh": 7.873,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.494084,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-05",
-          "coal_share_pct": null,
-          "coal_gwh": 8.013,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.502845,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-06",
-          "coal_share_pct": null,
-          "coal_gwh": 8.069,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.506366,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-07",
-          "coal_share_pct": null,
-          "coal_gwh": 8.359,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.524581,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-08",
-          "coal_share_pct": null,
-          "coal_gwh": 8.442,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.529771,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-09",
-          "coal_share_pct": null,
-          "coal_gwh": 8.113,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.5092,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-10",
-          "coal_share_pct": null,
-          "coal_gwh": 8.794,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.551917,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-11",
-          "coal_share_pct": null,
-          "coal_gwh": 7.992,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.501542,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-12",
-          "coal_share_pct": null,
-          "coal_gwh": 7.951,
-          "coal_gwh_source": "climate_trace",
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.498992,
-          "co2_source": "climate_trace"
-        },
-        {
           "month": "2026-01",
           "coal_share_pct": null,
           "coal_gwh": 7.718,
@@ -2365,126 +1890,6 @@
     "GHA": {
       "name": "Ghana",
       "rows": [
-        {
-          "month": "2025-01",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.779798,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-02",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.746244,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-03",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.807949,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-04",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.736553,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-05",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.744776,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-06",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.681925,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-07",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.682638,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-08",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.666678,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-09",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.670842,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-10",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.717586,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-11",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.713672,
-          "co2_source": "climate_trace"
-        },
-        {
-          "month": "2025-12",
-          "coal_share_pct": null,
-          "coal_gwh": null,
-          "coal_gwh_source": null,
-          "renewables_share_pct": null,
-          "renewables_gwh": null,
-          "co2_mt": 0.750687,
-          "co2_source": "climate_trace"
-        },
         {
           "month": "2026-01",
           "coal_share_pct": null,
@@ -2604,8 +2009,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 7.76,
           "renewables_gwh": 740.0,
-          "co2_mt": 6.935277141305543,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.56,
+          "co2_source": "ember"
         },
         {
           "month": "2025-02",
@@ -2614,8 +2019,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 8.27,
           "renewables_gwh": 820.0,
-          "co2_mt": 6.421403855766555,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.82,
+          "co2_source": "ember"
         },
         {
           "month": "2025-03",
@@ -2624,8 +2029,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 9.48,
           "renewables_gwh": 910.0,
-          "co2_mt": 7.497793288815079,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.54,
+          "co2_source": "ember"
         },
         {
           "month": "2025-04",
@@ -2634,8 +2039,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 8.98,
           "renewables_gwh": 1030.0,
-          "co2_mt": 7.8253375707204,
-          "co2_source": "climate_trace"
+          "co2_mt": 7.0,
+          "co2_source": "ember"
         },
         {
           "month": "2025-05",
@@ -2644,8 +2049,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 8.17,
           "renewables_gwh": 930.0,
-          "co2_mt": 8.06945488743666,
-          "co2_source": "climate_trace"
+          "co2_mt": 7.02,
+          "co2_source": "ember"
         },
         {
           "month": "2025-06",
@@ -2654,8 +2059,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 6.95,
           "renewables_gwh": 780.0,
-          "co2_mt": 7.638038940074756,
-          "co2_source": "climate_trace"
+          "co2_mt": 6.82,
+          "co2_source": "ember"
         },
         {
           "month": "2025-07",
@@ -2664,8 +2069,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 7.28,
           "renewables_gwh": 750.0,
-          "co2_mt": 7.676736351643036,
-          "co2_source": "climate_trace"
+          "co2_mt": 6.02,
+          "co2_source": "ember"
         },
         {
           "month": "2025-08",
@@ -2674,8 +2079,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 8.05,
           "renewables_gwh": 880.0,
-          "co2_mt": 7.6219265916493555,
-          "co2_source": "climate_trace"
+          "co2_mt": 6.08,
+          "co2_source": "ember"
         },
         {
           "month": "2025-09",
@@ -2684,8 +2089,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 7.17,
           "renewables_gwh": 720.0,
-          "co2_mt": 7.408317457786124,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.81,
+          "co2_source": "ember"
         },
         {
           "month": "2025-10",
@@ -2694,8 +2099,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 8.74,
           "renewables_gwh": 890.0,
-          "co2_mt": 7.60770901757098,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.81,
+          "co2_source": "ember"
         },
         {
           "month": "2025-11",
@@ -2704,8 +2109,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 9.06,
           "renewables_gwh": 920.0,
-          "co2_mt": 7.357061607710036,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.7,
+          "co2_source": "ember"
         },
         {
           "month": "2025-12",
@@ -2714,8 +2119,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 10.05,
           "renewables_gwh": 990.0,
-          "co2_mt": 7.3932663618148435,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.65,
+          "co2_source": "ember"
         },
         {
           "month": "2026-01",
@@ -2851,8 +2256,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 22.69,
           "renewables_gwh": 2300.0,
-          "co2_mt": 4.07149567238301,
-          "co2_source": "climate_trace"
+          "co2_mt": 3.76,
+          "co2_source": "ember"
         },
         {
           "month": "2025-02",
@@ -2861,8 +2266,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 25.56,
           "renewables_gwh": 2280.0,
-          "co2_mt": 3.65026803805584,
-          "co2_source": "climate_trace"
+          "co2_mt": 2.28,
+          "co2_source": "ember"
         },
         {
           "month": "2025-03",
@@ -2871,8 +2276,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 29.29,
           "renewables_gwh": 3320.0,
-          "co2_mt": 4.366289058444259,
-          "co2_source": "climate_trace"
+          "co2_mt": 3.58,
+          "co2_source": "ember"
         },
         {
           "month": "2025-04",
@@ -2881,8 +2286,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 28.23,
           "renewables_gwh": 3890.0,
-          "co2_mt": 4.869476212695799,
-          "co2_source": "climate_trace"
+          "co2_mt": 4.58,
+          "co2_source": "ember"
         },
         {
           "month": "2025-05",
@@ -2891,8 +2296,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 24.81,
           "renewables_gwh": 4019.9999999999995,
-          "co2_mt": 5.69267302209533,
-          "co2_source": "climate_trace"
+          "co2_mt": 4.24,
+          "co2_source": "ember"
         },
         {
           "month": "2025-06",
@@ -2901,8 +2306,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 22.32,
           "renewables_gwh": 3760.0,
-          "co2_mt": 5.61182669048283,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.06,
+          "co2_source": "ember"
         },
         {
           "month": "2025-07",
@@ -2911,8 +2316,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 21.3,
           "renewables_gwh": 3590.0,
-          "co2_mt": 5.838721266928349,
-          "co2_source": "climate_trace"
+          "co2_mt": 5.04,
+          "co2_source": "ember"
         },
         {
           "month": "2025-08",
@@ -2921,8 +2326,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 20.76,
           "renewables_gwh": 3560.0,
-          "co2_mt": 5.49462611088391,
-          "co2_source": "climate_trace"
+          "co2_mt": 4.74,
+          "co2_source": "ember"
         },
         {
           "month": "2025-09",
@@ -2931,8 +2336,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 22.76,
           "renewables_gwh": 3570.0,
-          "co2_mt": 5.33083926692835,
-          "co2_source": "climate_trace"
+          "co2_mt": 4.09,
+          "co2_source": "ember"
         },
         {
           "month": "2025-10",
@@ -2941,8 +2346,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 27.92,
           "renewables_gwh": 3660.0,
-          "co2_mt": 5.14857307768838,
-          "co2_source": "climate_trace"
+          "co2_mt": 3.6,
+          "co2_source": "ember"
         },
         {
           "month": "2025-11",
@@ -2951,8 +2356,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 30.08,
           "renewables_gwh": 3350.0,
-          "co2_mt": 4.46679244113591,
-          "co2_source": "climate_trace"
+          "co2_mt": 2.05,
+          "co2_source": "ember"
         },
         {
           "month": "2025-12",
@@ -2961,8 +2366,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 26.67,
           "renewables_gwh": 2990.0,
-          "co2_mt": 4.81434657227803,
-          "co2_source": "climate_trace"
+          "co2_mt": 3.61,
+          "co2_source": "ember"
         },
         {
           "month": "2026-01",
@@ -3074,7 +2479,8 @@
           "ember"
         ],
         "co2": [
-          "climate_trace"
+          "climate_trace",
+          "ember"
         ]
       }
     },
@@ -3088,8 +2494,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 9.41,
           "renewables_gwh": 1340.0,
-          "co2_mt": 6.442466,
-          "co2_source": "climate_trace"
+          "co2_mt": 7.02,
+          "co2_source": "ember"
         },
         {
           "month": "2025-02",
@@ -3098,8 +2504,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 6.6,
           "renewables_gwh": 1000.0,
-          "co2_mt": 6.342347,
-          "co2_source": "climate_trace"
+          "co2_mt": 8.0,
+          "co2_source": "ember"
         },
         {
           "month": "2025-03",
@@ -3108,8 +2514,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 6.74,
           "renewables_gwh": 1190.0,
-          "co2_mt": 7.933133,
-          "co2_source": "climate_trace"
+          "co2_mt": 9.38,
+          "co2_source": "ember"
         },
         {
           "month": "2025-04",
@@ -3118,8 +2524,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 6.18,
           "renewables_gwh": 1060.0,
-          "co2_mt": 7.984881,
-          "co2_source": "climate_trace"
+          "co2_mt": 9.02,
+          "co2_source": "ember"
         },
         {
           "month": "2025-05",
@@ -3128,8 +2534,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 5.35,
           "renewables_gwh": 920.0,
-          "co2_mt": 8.381432,
-          "co2_source": "climate_trace"
+          "co2_mt": 9.32,
+          "co2_source": "ember"
         },
         {
           "month": "2025-06",
@@ -3138,8 +2544,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 7.02,
           "renewables_gwh": 1120.0,
-          "co2_mt": 7.754494,
-          "co2_source": "climate_trace"
+          "co2_mt": 8.65,
+          "co2_source": "ember"
         },
         {
           "month": "2025-07",
@@ -3148,8 +2554,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 8.03,
           "renewables_gwh": 1270.0,
-          "co2_mt": 7.208676,
-          "co2_source": "climate_trace"
+          "co2_mt": 8.5,
+          "co2_source": "ember"
         },
         {
           "month": "2025-08",
@@ -3158,8 +2564,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 7.04,
           "renewables_gwh": 1110.0,
-          "co2_mt": 7.542703,
-          "co2_source": "climate_trace"
+          "co2_mt": 8.39,
+          "co2_source": "ember"
         },
         {
           "month": "2025-09",
@@ -3168,8 +2574,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 6.46,
           "renewables_gwh": 940.0,
-          "co2_mt": 6.806006,
-          "co2_source": "climate_trace"
+          "co2_mt": 8.05,
+          "co2_source": "ember"
         },
         {
           "month": "2025-10",
@@ -3178,8 +2584,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 7.04,
           "renewables_gwh": 1080.0,
-          "co2_mt": 6.908345,
-          "co2_source": "climate_trace"
+          "co2_mt": 8.41,
+          "co2_source": "ember"
         },
         {
           "month": "2025-11",
@@ -3188,8 +2594,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 8.49,
           "renewables_gwh": 1210.0,
-          "co2_mt": 6.655722,
-          "co2_source": "climate_trace"
+          "co2_mt": 7.52,
+          "co2_source": "ember"
         },
         {
           "month": "2025-12",
@@ -3198,8 +2604,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 8.62,
           "renewables_gwh": 1300.0,
-          "co2_mt": 6.28937,
-          "co2_source": "climate_trace"
+          "co2_mt": 7.7,
+          "co2_source": "ember"
         },
         {
           "month": "2026-01",
@@ -3311,7 +2717,8 @@
           "ember"
         ],
         "co2": [
-          "climate_trace"
+          "climate_trace",
+          "ember"
         ]
       }
     },
@@ -3325,8 +2732,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 5.96,
           "renewables_gwh": 420.0,
-          "co2_mt": 1.453066,
-          "co2_source": "climate_trace"
+          "co2_mt": 1.24,
+          "co2_source": "ember"
         },
         {
           "month": "2025-02",
@@ -3335,8 +2742,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 5.68,
           "renewables_gwh": 370.0,
-          "co2_mt": 1.164279,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.93,
+          "co2_source": "ember"
         },
         {
           "month": "2025-03",
@@ -3345,8 +2752,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 6.17,
           "renewables_gwh": 430.0,
-          "co2_mt": 0.83355,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.62,
+          "co2_source": "ember"
         },
         {
           "month": "2025-04",
@@ -3355,8 +2762,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 6.07,
           "renewables_gwh": 410.0,
-          "co2_mt": 0.687211,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.54,
+          "co2_source": "ember"
         },
         {
           "month": "2025-05",
@@ -3365,8 +2772,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 5.75,
           "renewables_gwh": 410.0,
-          "co2_mt": 1.189423,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.51,
+          "co2_source": "ember"
         },
         {
           "month": "2025-06",
@@ -3375,8 +2782,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 5.97,
           "renewables_gwh": 410.0,
-          "co2_mt": 0.759256,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.55,
+          "co2_source": "ember"
         },
         {
           "month": "2025-07",
@@ -3385,8 +2792,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 6.51,
           "renewables_gwh": 480.0,
-          "co2_mt": 0.699741,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.54,
+          "co2_source": "ember"
         },
         {
           "month": "2025-08",
@@ -3395,8 +2802,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 6.93,
           "renewables_gwh": 510.0,
-          "co2_mt": 0.833589,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.66,
+          "co2_source": "ember"
         },
         {
           "month": "2025-09",
@@ -3405,8 +2812,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 7.07,
           "renewables_gwh": 510.0,
-          "co2_mt": 0.814749,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.75,
+          "co2_source": "ember"
         },
         {
           "month": "2025-10",
@@ -3415,8 +2822,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 6.95,
           "renewables_gwh": 510.0,
-          "co2_mt": 0.787005,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.52,
+          "co2_source": "ember"
         },
         {
           "month": "2025-11",
@@ -3425,8 +2832,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 7.12,
           "renewables_gwh": 510.0,
-          "co2_mt": 0.816381,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.59,
+          "co2_source": "ember"
         },
         {
           "month": "2025-12",
@@ -3435,8 +2842,8 @@
           "coal_gwh_source": "ember",
           "renewables_share_pct": 7.7,
           "renewables_gwh": 570.0,
-          "co2_mt": 1.112905,
-          "co2_source": "climate_trace"
+          "co2_mt": 0.71,
+          "co2_source": "ember"
         },
         {
           "month": "2026-01",
@@ -3548,7 +2955,8 @@
           "ember"
         ],
         "co2": [
-          "climate_trace"
+          "climate_trace",
+          "ember"
         ]
       }
     }
